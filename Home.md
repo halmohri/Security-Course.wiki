@@ -17,9 +17,6 @@ This course introduces a wide range of security problems in software, systems, a
 3. Authentication
 4. Authorization 
 5. [Passwords](https://github.com/halmohri/CS561/blob/main/papers/classical/Tan-CCS20.pdf)
-6. Malware 
-7. Operating system security
-8. Security of network protocols
-9. Transport Layer Security
-10. Wireless security
-11. Web security
+6. Secure operating systems
+7. Network security 
+8. Special topics 
