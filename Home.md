@@ -17,6 +17,6 @@ This course introduces a wide range of security problems in software, systems, a
 3. Authentication
 4. Authorization 
 5. [Passwords](https://github.com/halmohri/CS561/blob/main/papers/classical/Tan-CCS20.pdf)
-6. Secure operating systems
-7. Network security 
+6. Secure operating systems ([memory](https://github.com/halmohri/CS561/blob/main/papers/SoK/szekeres2013.pdf))
+7. Network security ([analysis of SSL](https://github.com/halmohri/CS561/blob/main/papers/SoK/clark2013.pdf))
 8. Special topics 
