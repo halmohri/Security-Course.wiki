@@ -11,8 +11,8 @@ This course introduces a wide range of security problems in software, systems, a
 
 
 ## Schedule of study 
-| Course Topic      | Week 1 |
-| ----------- | ----------- |
+| Course Topic      | Week | Notes
+| ----------- | ----------- | ----------- |
 | [Basics and principles of security](https://github.com/halmohri/CS561/blob/main/papers/classical/Saltzer-and-Schroeder.pdf)      | Week 1       |
 | [Introduction to cryptography](https://github.com/halmohri/CS561/blob/main/papers/classical/diffie.pdf)   | Week 2        |
 | Basic cryptography tools | Week 3 |
