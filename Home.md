@@ -11,12 +11,16 @@ This course introduces a wide range of security problems in software, systems, a
 
 
 ## Schedule of study 
+| Course Topic      | Week 1 |
+| ----------- | ----------- |
+| [Basics and principles of security](https://github.com/halmohri/CS561/blob/main/papers/classical/Saltzer-and-Schroeder.pdf)      | Week 1       |
+| [Introduction to cryptography](https://github.com/halmohri/CS561/blob/main/papers/classical/diffie.pdf)   | Week 2        |
+| Basic cryptography tools | Week 3 |
+| Passwords | Week 4 |
+| Authentication  | Weeks 5 & 6 |
+| Security in operating systems ([memory](https://github.com/halmohri/CS561/blob/main/papers/SoK/szekeres2013.pdf)) | Week 7 |
+| Secure system design | Week 8 |
+| Midterm | Week 9 |
+| Basic network security problems & protocols (ARP, DNS, VPN) | Week 10 & 11 |
+| [Transport Layer Security](https://github.com/halmohri/CS561/blob/main/papers/SoK/clark2013.pdf)) | Week 12 |
 
-1. [Basics and principles of security](https://github.com/halmohri/CS561/blob/main/papers/classical/Saltzer-and-Schroeder.pdf)
-2. [Principles of cryptography](https://github.com/halmohri/CS561/blob/main/papers/classical/diffie.pdf)
-3. Authentication
-4. Authorization 
-5. [Passwords](https://github.com/halmohri/CS561/blob/main/papers/classical/Tan-CCS20.pdf)
-6. Secure operating systems ([memory](https://github.com/halmohri/CS561/blob/main/papers/SoK/szekeres2013.pdf))
-7. Network security ([analysis of SSL](https://github.com/halmohri/CS561/blob/main/papers/SoK/clark2013.pdf))
-8. Special topics ([Zero-knowledge proofs](https://github.com/halmohri/CS561/blob/main/papers/privacy/2014-617.pdf))
