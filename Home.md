@@ -21,6 +21,6 @@ This course introduces a wide range of security problems in software, systems, a
 | Security in operating systems ([memory](https://github.com/halmohri/CS561/blob/main/papers/SoK/szekeres2013.pdf)) | Week 7 |
 | Secure system design | Week 8 |
 | Midterm | Week 9 |
-| Basic network security problems & protocols (ARP, DNS, VPN) | Week 10 & 11 |
+| Basic network security problems & protocols (ARP, DNS, VPN) | Weeks 10 & 11 |
 | [Transport Layer Security](https://github.com/halmohri/CS561/blob/main/papers/SoK/clark2013.pdf)) | Week 12 |
 
