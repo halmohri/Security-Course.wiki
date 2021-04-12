@@ -14,11 +14,11 @@ This course introduces a wide range of security problems in software, systems, a
 | Course Topic      | Week | Notes
 | ----------- | ----------- | ----------- |
 | [Basics and principles of security](https://github.com/halmohri/CS561/blob/main/papers/classical/Saltzer-and-Schroeder.pdf)      | Week 1       |
-| Attacks | Week 2 |
-| Passwords | Week 3 |
-| [Introduction to cryptography](https://github.com/halmohri/CS561/blob/main/papers/classical/diffie.pdf)   | Week 4        |
-| Authentication  | Weeks 5 & 6 |
-| Security in operating systems ([memory](https://github.com/halmohri/CS561/blob/main/papers/SoK/szekeres2013.pdf)) | Week 7 |
+| Attacks & Passwords | Week 2 |
+| [Introduction to cryptography](https://github.com/halmohri/CS561/blob/main/papers/classical/diffie.pdf)   | Week 3        |
+| Authentication  | Weeks 4 & 5 |
+| Security in operating systems ([memory](https://github.com/halmohri/CS561/blob/main/papers/SoK/szekeres2013.pdf)) | Week 6 |
+| Malware | Week 7 |
 | Secure system design | Week 8 |
 | Midterm | Week 9 |
 | Basic network security problems & protocols (ARP, DNS, VPN) | Weeks 10 & 11 |
